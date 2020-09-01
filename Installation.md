@@ -1,4 +1,4 @@
-## Obtaining HomeHub secret key
+## Obtaining HeatHub secret key
 
 Before starting you will need to obtain the system secret from your Wiser HeatHub:
 
@@ -10,5 +10,6 @@ Before starting you will need to obtain the system secret from your Wiser HeatHu
 5. Press the 'setup' button again.
     * The setup light should return to normal.
 
-You will also need the IP address of your HeatHub - you should be able to find this from your router (it normally
-appears as `WiserHeatXXX`).
+## HeatHub address
+
+The plugin should auto-detect the address of your HeatHub the same way as the official app. If it cannot find your HeatHub you can manually set the address by selecting **Manual HeatHub Address** from the settings page (or setting `overrideAddress` in `config.json`).
